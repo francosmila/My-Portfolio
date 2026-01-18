@@ -10,6 +10,8 @@ This project is my personal portfolio website. It works as a central place to sh
 * [Web Portfolio](https://francoscamila.com/)
 * [Instagram](https://www.instagram.com/cati.cornio/)
 
+## Have a Peek 👀
+[Preview](https://francoscamila.com/)
 
 ## Installation 
 No installation needed. Just open the folder or double-click the .html file and you’re good to go.
